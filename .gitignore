@@ -10,6 +10,8 @@
 # Build
 bin/
 obj/
+.vs/
+packages/
 
 # Rider / JetBrains
 .idea/
